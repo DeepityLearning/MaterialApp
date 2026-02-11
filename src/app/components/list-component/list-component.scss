@@ -1,0 +1,12 @@
+.example-card {
+  max-width: 400px;
+  margin: 20px;
+}
+
+.contaner{
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: space-around;
+  padding: 10px;
+}
